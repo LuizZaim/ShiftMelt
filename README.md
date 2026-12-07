@@ -14,14 +14,15 @@ Existem duas formas de utilizar o ShiftMelt:
 ### 1. Usuário Comum (Executável)
 Se pretendes apenas utilizar a ferramenta sem instalar o Python:
 1. Vai à secção [Releases](https://github.com/LuizZaim/ShiftMelt/releases) no lado direito desta página.
-2. Descarrega o ficheiro `SHIFTMELT.exe`.
+2. Descarrega o ficheiro `app.exe`.
 3. Executa o ficheiro diretamente no Windows.
 
 ### 2. Programador (Código-fonte)
-Se pretendes explorar o código ou rodar via terminal:
+Se pretendes explorar o código ou rodar via terminal, precisas de Python 3.10 ou superior e, para os downloads do YouTube, do [Deno](https://deno.com/) ou do [Node.js](https://nodejs.org/):
 1. Clona este repositório: `git clone https://github.com/LuizZaim/ShiftMelt.git`
-2. Instala as dependências: `pip install -r requirements.txt`
-3. Executa o programa: `python main.py`
+2. Entra na pasta: `cd ShiftMelt`
+3. Instala as dependências: `pip install -r requirements.txt`
+4. Executa o programa: `python app.py`
 
 ## 🛠️ Tecnologias Utilizadas
 * **Linguagem:** Python 3.x

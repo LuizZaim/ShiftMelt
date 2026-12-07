@@ -1,0 +1,6 @@
+customtkinter
+moviepy>=2.0
+pillow
+requests
+static-ffmpeg
+yt-dlp[default]>=2025.11.12
